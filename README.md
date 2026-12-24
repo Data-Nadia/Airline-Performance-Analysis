@@ -81,5 +81,5 @@ https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset
 
 ![image alt](https://github.com/Data-Nadia/Airline-Performance-Analysis/blob/db8ff1ccb821898505a7f87e13b54682eaea4fa2/Flight%20Dashboard.PNG)
 
-![image alt]https://github.com/Data-Nadia/Airline-Performance-Analysis/blob/66c8f729d342791da8237a97d8e3b258e5a142f4/Flight%20starschema.png
+![image alt](https://github.com/Data-Nadia/Airline-Performance-Analysis/blob/66c8f729d342791da8237a97d8e3b258e5a142f4/Flight%20starschema.png)
 
