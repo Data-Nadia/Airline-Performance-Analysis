@@ -4,15 +4,8 @@
 
 Developed an interactive Power BI dashboard to analyze airline operational performance, flight delays, cancellations, and traffic patterns. The project focuses on evaluating flight reliability, identifying delay causes, comparing airline performance, and supporting data-driven operational decisions.
 
-## 📷 Dashboard Preview
-
-### Dashboard Design 1
-
-![Airline Performance Dashboard](Screenshots/Dashboard_Design_1.png)
-
-### Dashboard Design 2
-
-![Airline Performance Dashboard](Screenshots/Dashboard_Design_2.png)
+📂 Dataset
+https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset-2019-2023/data?select=flights_sample_3m.csv
 
 ## 🎯 Business Objectives
 
