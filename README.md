@@ -16,9 +16,6 @@ https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset
 - Evaluate the underlying causes of flight delays.
 - Analyze flight traffic across geographical regions.
 - Support data-driven operational improvements.
-## 📂 Dataset
-
-- Source:  Kaggle – Flight Delay and Cancellation Dataset (2019–2023)
 
 ## 📊 Dashboard Features
 
