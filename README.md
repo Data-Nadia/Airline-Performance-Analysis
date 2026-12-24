@@ -79,7 +79,7 @@ https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset
 
 ### Dashboard Design 1
 
-(https://github.com/Data-Nadia/Airline-Performance-Analysis/blob/db8ff1ccb821898505a7f87e13b54682eaea4fa2/Flight%20Dashboard.PNG)
+![image alt](https://github.com/Data-Nadia/Airline-Performance-Analysis/blob/db8ff1ccb821898505a7f87e13b54682eaea4fa2/Flight%20Dashboard.PNG)
 
 
 
